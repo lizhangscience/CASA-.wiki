@@ -9,9 +9,11 @@ https://askubuntu.com/questions/338726/cant-execute-terminal-commands-the-comman
 As the error say, you should add /usr/bin directory to your PATH environment variable. To do this, run the following command in terminal:
 
 export PATH=$PATH:/usr/bin
+
 After you can use sudo, you can edit /etc/environment file to make the change permanent, so, run in terminal:
 
 sudo nano /etc/environment
+
 to edit the file. Make sure that the path is something like this:
 
 PATH="/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games"
